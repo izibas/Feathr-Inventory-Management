@@ -1,9 +1,9 @@
+#k8 deployment will keep the DB alive
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: mongodb
+  name: mongodb-deployment
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: mongodb
@@ -16,4 +16,4 @@ spec:
       - name: mongodb
         image: mongo:latest
         ports:
-        - containerPort: 27017
+        - containerPort: 27017 #default port for mongodb

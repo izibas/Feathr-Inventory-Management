@@ -1,23 +1,21 @@
+#Kubernetes deployment manages inventory-manager pod 
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: flask-app
+  name: inventory-manager
 spec:
-  replicas: 1
   selector:
     matchLabels:
-      app: flask-app
+      app: inventory-manager
   template:
     metadata:
       labels:
-        app: flask-app
+        app: inventory-manager
     spec:
       containers:
-      - name: flask-app
+      - name: inventory-manager
         image: inventory-app:latest
-        imagePullPolicy: Never
-        ports:
-        - containerPort: 5000
         env:
         - name: MONGO_URI
           value: "mongodb://mongodb-service:27017/"
