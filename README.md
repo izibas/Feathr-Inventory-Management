@@ -24,6 +24,11 @@ I deployed by using Docker desktop built in kubernetes cluster. In terminal run 
 - curl http://localhost:30001/products 
 - curl "http://localhost:30001/products/search?query=Laptop" #to test search query
 
+# Curl Results 
+<img width="1193" height="82" alt="Image" src="https://github.com/user-attachments/assets/ca90ab7c-3f83-4877-b4fb-bae5869fe301" /> 
+
+<img width="1185" height="102" alt="Image" src="https://github.com/user-attachments/assets/338d6c08-d016-4b35-9a1e-e6eade2645cd" />
+
 # How is this system set up? 
 - Flask REST API: central application layer that handles routing. This is where the user send a request about a product. 
 
