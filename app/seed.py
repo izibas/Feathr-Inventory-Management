@@ -2,7 +2,7 @@
 
 import requests #send HTTP requests to API
 
-BASE_URL = "http://localhost:5000/products"
+BASE_URL = "http://localhost:30001/products"
 
 sample_products = [
     {

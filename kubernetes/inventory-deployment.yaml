@@ -16,6 +16,7 @@ spec:
       containers:
       - name: inventory-manager
         image: inventory-app:latest
+        imagePullPolicy: Never
         env:
         - name: MONGO_URI
           value: "mongodb://mongodb-service:27017/"
